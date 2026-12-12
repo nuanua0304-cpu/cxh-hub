@@ -3,7 +3,7 @@ local Players = game:GetService("Players")
 local CoreGui = game:GetService("CoreGui")
 local LocalPlayer = Players.LocalPlayer
 
-local API_URL = "https://metallic-virgin-experiment-enables.trycloudflare.com"
+local API_URL = "https://recommended-brass-manufacturer-bristol.trycloudflare.com"
 local requestFunc = (syn and syn.request) or (http and http.request) or http_request or request
 
 local parentGui = (gethui and gethui()) or CoreGui
