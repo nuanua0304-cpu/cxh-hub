@@ -1,5 +1,5 @@
 local HttpService = game:GetService("HttpService")
-local API_URL = "https://bridges-purchasing-blind-disciplines.trycloudflare.com"
+local API_URL = "https://ment-owners-endangered-weed.trycloudflare.com"
 local requestFunc = (syn and syn.request) or (http and http.request) or http_request or request
 
 local ok, res = pcall(function()
